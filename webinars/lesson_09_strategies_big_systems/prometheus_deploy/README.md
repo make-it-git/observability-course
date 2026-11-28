@@ -41,8 +41,7 @@ node_load1
 ### Install sample app
 
 ```shell
-eval $(minikube docker-env)
-docker build -t my-go-app:latest .
+minikube image build -t my-go-app:latest .
 kubectl apply -f k8s/service.yaml -f k8s/deployment.yaml
 kubectl port-forward svc/my-service 8080:8080
 curl localhost:8080

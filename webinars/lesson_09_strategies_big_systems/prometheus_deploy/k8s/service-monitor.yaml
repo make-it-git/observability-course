@@ -4,6 +4,7 @@ metadata:
   name: my-go-app-servicemonitor
   namespace: monitoring
   labels:
+    release: prometheus
     app: my-go-app
 spec:
   selector:
